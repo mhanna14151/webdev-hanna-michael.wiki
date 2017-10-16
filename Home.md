@@ -28,38 +28,34 @@ continue to practice, I'll expand it to have some of my current and previous wor
 
                       Links For Web Development Course:
 
-Root to the hosted environment on Heroku (or AWS, or OpenShift)
+Root to the hosted environment on Heroku
 https://webdev-hanna-michael.herokuapp.com/
 
 
-Link to your project (you might need to come back to this)
+Link to your project: Pending
 
 
-Link to your assignment (you might need to come back to this)
-
-
-
+Link to your assignment: https://webdev-hanna-michael.herokuapp.com/
 
 
 --------------------------------------------------------------------------------
 
 
-
 Dr. Racket (Functional language) Project: Space Invaders:
 
--- insert link here
+-- insert link here: Pending
 
 C: Final Project utilizing BFS
 
--- insert link here:
+-- insert link here: Pending
 
 Java: Symbol Recognizer
 
--- insert link here:
+-- insert link here: Pending
 
-Java: K-Means Clustering
+Java: K-Means Clustering:
 
--- insert link here
+-- insert link here: Pending
 
 MySQL: Theoretical Database for Ride-Sharing Company Only utilizing self-driving cars
 
@@ -67,7 +63,7 @@ Description: Allows Owners of Vehicles and Consumers (Riders) to register for th
 register cars, book rides, etc. Designed in a way in which one could hopefully replace our
 'map' (essentially an x-y coordinate plane0) with Google's API.
 
--- insert link here
+-- insert link here: Pending
 
 
 
