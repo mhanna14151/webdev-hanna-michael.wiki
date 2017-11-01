@@ -1,8 +1,9 @@
 # Proof Of Concept for SpaceBook Project
 
-## This repository has our project in it.  We're still working out how to show off our experiments.
-## Link: https://github.com/Sneezembop/SpaceBook/
-### Our Repository on Mile's account.
+### This repository has our project in it.  We're still working out how to show off our experiments.
+### Link: https://github.com/Sneezembop/SpaceBook/
+
+Our Repository on Miles' account.
 
 Thus Far API calls for: 
 1) Asteroid ID search - search for asteroids by ID#
