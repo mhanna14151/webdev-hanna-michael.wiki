@@ -1,3 +1,5 @@
+Go to https://github.com/Sneezembop/SpaceBook/ for most recent build
+
 In the Testing page, create detailed steps to test your application. The tests should validate that you have met the functional requirements of your project. Write DETAILED steps that test the following
 
 ### A user related to another user, e.g., a fan follows their favorite cricket player, a manager gives an employee a raise, an airbnb guest leaves a message for their host, etc.
