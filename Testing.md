@@ -1,6 +1,13 @@
-Go to https://github.com/Sneezembop/SpaceBook/ for most recent build
+PLEASE GO TO FOR THE MOST RECENT VERSION:
+https://github.com/Sneezembop/SpaceBook/wiki
 
 In the Testing page, create detailed steps to test your application. The tests should validate that you have met the functional requirements of your project. Write DETAILED steps that test the following
+
+### Anonymous Functionality
+
+- Starting from the Homepage click on 'Continue to SpaceBook'
+- After navigating to the login page, click on 'Search Our Website'
+- Enter valid query such as 'Mars', click on the magnifying glass glyphicon
 
 ### A user related to another user, e.g., a fan follows their favorite cricket player, a manager gives an employee a raise, an airbnb guest leaves a message for their host, etc.
 
@@ -63,7 +70,10 @@ In the Testing page, create detailed steps to test your application. The tests s
 
 ### An admin lists all users
 
-[TO DO]
+- Log in as an admin
+- From the profile page click on the 'Find All Users' button
+- Navigate to list of all users, shows by their username
+- Click on user's username to go to their profile page
 
 ### An admin edits/updates a particular user
 
@@ -78,3 +88,11 @@ In the Testing page, create detailed steps to test your application. The tests s
 - Search for any user and navigate to their profile page
 - From the profile page select the 'edit' button
 - Select Delete at the bottom
+
+### Different Functionalities for different users
+- Login as any user
+- If you login as an Admin, University, Professional, or Organization, on your profile page, you will see a button 'Contribute Content'
+- Amateur users cannot and do not have access to this button
+- After clicking on this button, depending on the user type, you will have access to create certain content
+- After filling out the necessary form, and pressing 'Create', the object will be created
+- You can navigate back to profile and then press 'Search' and query for the object you just created
